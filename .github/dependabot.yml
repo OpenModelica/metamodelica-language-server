@@ -17,6 +17,13 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # @types/vscode must not be newer than engines.vscode, or vsce refuses
+      # to package. Bump both together by hand.
+      - dependency-name: "@types/vscode"
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
     groups:
       npm-development:
         dependency-type: development
