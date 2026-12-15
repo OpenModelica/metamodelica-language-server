@@ -2,6 +2,11 @@
 
 [![Build](https://github.com/OpenModelica/metamodelica-language-server/actions/workflows/test.yml/badge.svg)](https://github.com/OpenModelica/metamodelica-language-server/actions/workflows/test.yml)
 
+> [!IMPORTANT]
+> MetaModelica will be removed in OpenModelica v2.0.0. From then on this
+> language server is no longer needed. Version 0.4.0 is its last planned
+> release and the repository will be archived.
+
 A very early version of a MetaModelica Language Server based on
 [OpenModelica/tree-sitter-metamodelica](https://github.com/OpenModelica/tree-sitter-metamodelica).
 
