@@ -2,6 +2,11 @@
 
 [![Build](https://github.com/OpenModelica/metamodelica-language-server/actions/workflows/test.yml/badge.svg)](https://github.com/OpenModelica/metamodelica-language-server/actions/workflows/test.yml)
 
+> [!IMPORTANT]
+> MetaModelica will be removed in OpenModelica v2.0.0. From then on this
+> language server is no longer needed. Version 0.4.0 is its last planned
+> release and the repository will be archived.
+
 A very early version of a MetaModelica Language Server based on
 [OpenModelica/tree-sitter-metamodelica](https://github.com/OpenModelica/tree-sitter-metamodelica).
 
@@ -102,7 +107,7 @@ building), the tool is available as `mmlsc`.
 ### Via VSIX File
 
 Download the latest
-[metamodelica-language-server-0.3.1.vsix](https://github.com/OpenModelica/metamodelica-language-server/releases/download/v0.3.1/metamodelica-language-server-0.3.1.vsix)
+[metamodelica-language-server-0.4.0.vsix](https://github.com/OpenModelica/metamodelica-language-server/releases/download/v0.4.0/metamodelica-language-server-0.4.0.vsix)
 from the
 [releases](https://github.com/OpenModelica/metamodelica-language-server/releases)
 page.
@@ -112,7 +117,7 @@ on how to install a .vsix file.
 Use the `Install from VSIX` command or run
 
 ```bash
-code --install-extension metamodelica-language-server-0.3.1.vsix
+code --install-extension metamodelica-language-server-0.4.0.vsix
 ```
 
 ## Contributing ❤️
